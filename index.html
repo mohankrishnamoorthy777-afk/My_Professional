@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohan K – News Editor &amp; Tamil Content Creator</title>
+<meta name="description" content="Portfolio of Mohan K, Sub-Editor at One India Tamil with experience in Tamil news, cinema coverage and graphic design.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📰%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Noto+Sans+Tamil:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3f5f9; --card:#ffffff; --ink:#122040; --muted:#55627f;
+  --line:#d5dbe8; --live:#e4252f; --reel:#ffc22e; --on-live:#fff;
+  --display:"Bricolage Grotesque","Noto Sans Tamil",system-ui,sans-serif;
+  --body:"Source Serif 4","Noto Sans Tamil",Georgia,serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#0e1526;--card:#16203a;--ink:#eef1f8;--muted:#9aa7c4;--line:#27345a;color-scheme:dark}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.125rem;line-height:1.65}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--live);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);line-height:1.05;letter-spacing:-.02em}
+
+/* top bar */
+header.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:.7rem;font-family:var(--display)}
+.logo{font-weight:800;text-decoration:none;font-size:1.15rem}
+.logo i{display:inline-block;width:.7rem;height:.7rem;background:var(--live);border-radius:50%;margin-right:.5rem}
+nav{display:flex;gap:1.3rem;font-size:.98rem;font-weight:600}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+@media(max-width:620px){nav a:not(:last-child){display:none}}
+
+/* hero */
+.hero{padding:clamp(3rem,9vw,7rem) 0 0}
+.hello{font-family:var(--display);font-weight:600;color:var(--muted);font-size:1.3rem}
+.hero h1{font-size:clamp(4.2rem,17vw,13rem);font-weight:800;letter-spacing:-.05em;margin:.4rem 0 1.8rem}
+.hero h1 span{color:var(--live)}
+.lower-third{display:flex;flex-wrap:wrap;max-width:720px;box-shadow:0 14px 0 -8px var(--reel);animation:slide .8s cubic-bezier(.2,.8,.2,1) both}
+.lower-third b{background:var(--live);color:var(--on-live);font-family:var(--display);padding:.9rem 1.2rem;font-size:1.1rem;letter-spacing:.02em}
+.lower-third p{flex:1;min-width:240px;background:var(--ink);color:var(--paper);padding:.9rem 1.3rem;font-family:var(--display);font-weight:600;font-size:1.15rem;line-height:1.35}
+@keyframes slide{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.intro{max-width:34rem;margin:2.8rem 0 3.5rem;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:3.5rem}
+.btn{font-family:var(--display);font-weight:700;text-decoration:none;padding:.8rem 1.4rem;border-radius:999px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer;font-size:1rem}
+.btn.fill{background:var(--ink);color:var(--paper)}
+.btn:hover{background:var(--reel);border-color:var(--reel);color:#122040}
+
+/* ticker */
+.ticker{background:var(--live);color:#fff;overflow:hidden;white-space:nowrap;font-family:var(--display);font-weight:700;padding:.75rem 0}
+.ticker div{display:inline-flex;gap:3rem;padding-left:3rem;animation:tick 38s linear infinite}
+.ticker span::before{content:"▶";font-size:.7em;margin-right:.8rem;color:var(--reel)}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none;flex-wrap:wrap;white-space:normal}.lower-third{animation:none}html{scroll-behavior:auto}}
+
+/* sections */
+section{padding:clamp(3.5rem,8vw,6rem) 0}
+section h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:2.2rem}
+.sub{color:var(--muted);max-width:36rem;margin:-1.4rem 0 2.2rem}
+
+/* timeline */
+.tl{list-style:none;padding:0;border-left:3px solid var(--ink);margin-left:.5rem}
+.tl li{position:relative;padding:0 0 2.6rem 2rem}
+.tl li::before{content:"";position:absolute;left:-.62rem;top:.45rem;width:1.05rem;height:1.05rem;border-radius:50%;background:var(--paper);border:3px solid var(--ink)}
+.tl li.now::before{background:var(--live);border-color:var(--live);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px color-mix(in srgb,var(--live) 25%,transparent)}}
+@media(prefers-reduced-motion:reduce){.tl li.now::before{animation:none}}
+.tl time{font-family:var(--display);font-weight:700;color:var(--muted);font-size:.98rem}
+.tl h3{font-size:1.6rem;margin:.2rem 0}
+.tl p{color:var(--muted)}
+.tag{display:inline-block;background:var(--live);color:#fff;font-family:var(--display);font-size:.8rem;font-weight:700;padding:.1rem .6rem;border-radius:4px;margin-left:.6rem;vertical-align:middle}
+
+/* desks (interests) */
+.desks{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.desk{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.8rem}
+.desk:nth-child(2){border-radius:48px 18px 18px 18px}
+.desk:nth-child(3){border-radius:18px 18px 48px 18px}
+.desk .ic{font-size:2.2rem;display:block;margin-bottom:1rem}
+.desk h3{font-size:1.5rem;margin-bottom:.5rem}
+.desk p{color:var(--muted);font-size:1.02rem}
+
+/* skills + edu */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:3rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0}
+.chips li{font-family:var(--display);font-weight:600;border:2px solid var(--ink);border-radius:999px;padding:.45rem 1.1rem}
+.chips li:nth-child(odd){background:var(--reel);border-color:var(--reel);color:#122040}
+.edu{list-style:none;padding:0}
+.edu li{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.edu strong{font-family:var(--display);font-size:1.15rem}
+.edu small{display:block;color:var(--muted);font-size:.95rem}
+.edu em{font-family:var(--display);font-style:normal;font-weight:800;font-size:1.4rem;white-space:nowrap}
+.lang{margin-top:2rem;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--ink);color:var(--paper)}
+.contact h2{font-size:clamp(2.6rem,8vw,6rem)}
+.contact .btn{border-color:var(--paper);color:var(--paper)}
+.contact .btn.fill{background:var(--reel);border-color:var(--reel);color:#122040}
+.contact .btn:hover{background:var(--live);border-color:var(--live);color:#fff}
+.contact p{opacity:.8;max-width:30rem;margin-bottom:2rem}
+#copied{margin-left:.5rem;font-family:var(--display);font-weight:600;color:var(--reel)}
+footer{padding:1.6rem 0;font-size:.95rem;color:var(--muted);font-family:var(--display)}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#top"><i></i>Mohan K</a>
+    <nav aria-label="Sections">
+      <a href="#work">Experience</a>
+      <a href="#interests">Interests</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <p class="hello">வணக்கம், I’m</p>
+      <h1>Mohan<span>.</span>K</h1>
+      <div class="lower-third">
+        <b>On the desk</b>
+        <p>Sub-Editor at One India Tamil, Bangalore. Writing Tamil news since 2018.</p>
+      </div>
+      <p class="intro">I edit and write Tamil news and entertainment stories, from breaking headlines to cinema coverage. I also design graphics and make memes. I’m looking for a challenging, healthy workplace where I can help the team grow.</p>
+      <div class="cta">
+        <a class="btn fill" href="#contact">Get in touch</a>
+        <a class="btn" href="#work">See my experience</a>
+      </div>
+    </div>
+    <div class="ticker" aria-hidden="true">
+      <div>
+        <span>Sub-Editor, One India Tamil (2019 to now)</span>
+        <span>Sub-Editor, Cineulagam (2018 to 2019)</span>
+        <span>B.Sc, Presidency College, Chennai</span>
+        <span>Tamil and English</span>
+        <span>News, cinema, memes and graphic design</span>
+        <span>Sub-Editor, One India Tamil (2019 to now)</span>
+        <span>Sub-Editor, Cineulagam (2018 to 2019)</span>
+        <span>B.Sc, Presidency College, Chennai</span>
+        <span>Tamil and English</span>
+        <span>News, cinema, memes and graphic design</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <ol class="tl">
+        <li class="now">
+          <time>Sep 2019 to present</time>
+          <h3>Sub-Editor <span class="tag">Current</span></h3>
+          <p>One India Tamil, Bangalore</p>
+        </li>
+        <li>
+          <time>Jun 2018 to Sep 2019</time>
+          <h3>Sub-Editor</h3>
+          <p>Cineulagam, Chennai</p>
+        </li>
+        <li>
+          <time>May 2017 to Mar 2018</time>
+          <h3>Vendor</h3>
+          <p>ComputerAgeManagementService, Chennai</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="interests" style="padding-top:0">
+    <div class="wrap">
+      <h2>What I love working on</h2>
+      <div class="desks">
+        <article class="desk">
+          <span class="ic" aria-hidden="true">🎬</span>
+          <h3>Cinema</h3>
+          <p>Tamil film news and entertainment stories, the field where my editing career began.</p>
+        </article>
+        <article class="desk">
+          <span class="ic" aria-hidden="true">📰</span>
+          <h3>News and memes</h3>
+          <p>Turning the day’s stories into clear headlines and shareable, funny memes.</p>
+        </article>
+        <article class="desk">
+          <span class="ic" aria-hidden="true">🎨</span>
+          <h3>Graphic design</h3>
+          <p>Creating visuals that make a story easier to notice and understand.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" style="padding-top:0">
+    <div class="wrap two">
+      <div>
+        <h2>Skills</h2>
+        <ul class="chips">
+          <li>Tamil typing</li>
+          <li>News editing</li>
+          <li>Team player</li>
+          <li>Communication</li>
+          <li>Quick learner</li>
+          <li>Graphic design</li>
+        </ul>
+        <p class="lang">Languages: Tamil and English</p>
+      </div>
+      <div>
+        <h2>Education</h2>
+        <ul class="edu">
+          <li><div><strong>B.Sc, 2018</strong><small>Presidency College (Autonomous), Chennai</small></div><em>60%</em></li>
+          <li><div><strong>Class 12, 2015</strong><small>Govt. Higher Secondary School, Kavaraipettai</small></div><em>73.5%</em></li>
+          <li><div><strong>Class 10, 2013</strong><small>Govt. High School, Anuppambattu</small></div><em>90.4%</em></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Let’s talk.</h2>
+      <p>Have a story, a project or a role in mind? Call or write to me.</p>
+      <div class="cta" style="margin:0">
+        <a class="btn fill" href="mailto:mohankrishnamoorthy777@gmail.com">Send an email</a>
+        <a class="btn" href="tel:+916381777273">Call +91 63817 77273</a>
+        <button class="btn" id="copy" type="button">Copy email</button>
+        <span id="copied" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Mohan K, based in Minjur, Thiruvallur.</div>
+</footer>
+
+<script>
+document.getElementById('copy').addEventListener('click', function(){
+  var out = document.getElementById('copied');
+  var email = 'mohankrishnamoorthy777@gmail.com';
+  function done(msg){ out.textContent = msg; setTimeout(function(){ out.textContent = ''; }, 2500); }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(email).then(function(){ done('Email copied'); }, function(){ done(email); });
+  } else { done(email); }
+});
+</script>
+</body>
+</html>
